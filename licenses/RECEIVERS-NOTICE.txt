@@ -15,3 +15,7 @@ libusb
     LGPL 2.1. https://libusb.info
 
 The licence texts are in this folder.
+
+AV1 for the receivers (webplayer/av1_ts.py): a Python port of the AV1 transport stream to Matroska converter
+of OpenTuner R01.01 by DH1RK (Transport/Av1TsToMatroska.cs), GNU GPL v3.
+Source: https://github.com/DH1RK/open_tuner

@@ -162,6 +162,7 @@ The licences are in the `licenses` folder.
 
 - **Evariste F5OEO** for the PlutoDVB2 firmware
 - **Tom ZR6TG** for OpenTuner, whose tuner code the tuner service uses
+- **Rudy DH1RK** for his OpenTuner AV1 converter, which QOCAST's receivers use to show AV1 (GPLv3). Thank you!
 - **OnAir** (adswill) for the receiver code that DATVision builds on
 - **F1EJP** for DATV-Easy, the reference for the encoder settings
 - **BATC** for the QO-100 wideband spectrum monitor and chat

@@ -1,17 +1,20 @@
 FFmpeg (tools\ffmpeg\bin: ffmpeg.exe, ffprobe.exe)
 
-QOCAST ships an unmodified FFmpeg build, licensed under the GNU Lesser General
-Public License version 2.1 or later (see FFmpeg-LGPL-2.1.txt). It was built
-without --enable-gpl and without --enable-nonfree.
+QOCAST ships an unmodified build of FFmpeg (https://ffmpeg.org), licensed under the GNU General Public
+License, version 2 or later (the text "ffmpeg -L" prints; the GPL v3 text is OpenTuner-GPLv3.txt in this
+folder). It is built with --enable-gpl and without --enable-nonfree: there is no fdk-aac in it, the sound is
+FFmpeg's own AAC.
 
-Version: N-127094-gf68e1afc1 (git commit f68e1afc1)
-Built with GCC 16.2.0 (MSYS2), with NVIDIA NVENC/NVDEC, Fraunhofer FDK AAC,
-SRT, DirectShow and FreeType.
+Version: N-129780-ge482e5b42 (FFmpeg git commit e482e5b42), built with GCC 16.2.0 (MSYS2) with
+media-autobuild_suite (https://github.com/m-ab-s/media-autobuild_suite). The exact configuration is printed by
+"ffmpeg -buildconf".
 
-Source code: https://git.ffmpeg.org/ffmpeg.git (commit f68e1afc1)
-             https://ffmpeg.org/download.html
+It contains, among others: x264 (GPL), x265 (GPL), VVenC (BSD-3-Clause-Clear), SVT-AV1 (BSD-3-Clause-Clear),
+dav1d (BSD-2-Clause), SRT (MPL-2.0), FreeType, HarfBuzz, NVIDIA NVENC/NVDEC headers (MIT), AMD AMF, Intel oneVPL.
 
-The AAC encoder is the Fraunhofer FDK AAC library, under its own licence
-(see FDK-AAC-NOTICE.txt). https://github.com/mstorsjo/fdk-aac
+Source code of FFmpeg: https://code.ffmpeg.org/FFmpeg/FFmpeg (commit e482e5b42)
+Source code of the libraries: https://code.videolan.org/videolan/x264, https://bitbucket.org/multicoreware/x265_git,
+https://github.com/fraunhoferhhi/vvenc, https://gitlab.com/AOMediaCodec/SVT-AV1, https://code.videolan.org/videolan/dav1d.
+On request the HB9IIU team gives the exact source of this build.
 
 FFmpeg is a trademark of Fabrice Bellard, originator of the FFmpeg project.
