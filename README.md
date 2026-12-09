@@ -13,16 +13,14 @@ page in your browser, the received pictures included.
 
 ![QOCAST main page](images/screenshot.png)
 
-## What's new in 0.15.0
+## What's new in 0.16.0
 
-- **Local mode** works with the new receivers: the Pluto transmits where your receiver listens (the offset is set by itself), so a MiniTiouner, a PicoTuner or an RTL-SDR dongle hears it. A click on the simulated signal tunes the receiver.
-- **Recording:** each receiver can record what it receives (the **i** button, **Rec**). One folder per callsign, the file name is the date and time. A red blinking **Rec.** shows while recording.
-- **Your TX slot is checked** against the real spectrum. A warning appears when another signal is inside the band your symbol rate needs, also when it becomes busy after you chose the slot. Start refuses until you choose another slot or a lower symbol rate.
-- **CPU load bar:** it shows how much of the load is QOCAST (with its FFmpeg and receivers), OBS and others.
-- **Two tuners:** QSO mode opens by itself at the start, and the second receiver tunes the beacon. A receiver that decodes nothing for 60 seconds goes back to the beacon by itself.
-- A MiniTiouner that another program is using (for example the MiniTiouner program) is skipped: the receivers use the next tuner, for example a PicoTuner.
-- **Video file:** a trash button deletes the selected film (after asking).
-- **Setup, Interface:** the message box under the Start stream button can be shown or hidden (hidden by default).
+- General polish: cosmetic refinements and various small improvements throughout the interface.
+- PicoTuner on the network (Ethernet): found by itself, two receivers (experimental).
+- Setup: new video codec choice "H.266 (experimental)" (processor only, smaller picture, almost no receiver can show it yet).
+- Setup: new video codec choice "AV1 (experimental)" (processor only; Open Tuner R01.01 or later shows it).
+- Receivers can show AV1 (converted for the browser, based on DH1RK's Open Tuner code); other streams are unchanged.
+- H.266 and AV1: at Start QOCAST checks the processor speed and uses the largest picture size it can encode live.
 
 Older versions: see the **[Releases](../../releases)** page.
 
@@ -149,7 +147,7 @@ You can also report a suspected false positive to your antivirus provider to hel
 
 The licences are in the `licenses` folder.
 
-- **FFmpeg** (the encoder: LGPL 2.1, with the Fraunhofer FDK AAC encoder; the receivers use a GPL v3 build),
+- **FFmpeg** (the encoder and the receivers: a GPL build with x264, x265, VVenC, SVT-AV1 and dav1d, without fdk-aac),
   **TSDuck** and the **Varela Round** font.
 - The **tuner service** (MiniTiouner and PicoTuner) contains tuner code from OpenTuner by Tom ZR6TG
   and is therefore GPLv3. Source code:
