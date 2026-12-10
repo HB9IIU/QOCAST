@@ -13,7 +13,7 @@ page in your browser, the received pictures included.
 
 ![QOCAST main page](images/screenshot.png)
 
-## What's new in 0.16.1
+## What's new in 0.16.3
 
 - Better film and camera tests for all codecs, with more detail on screen
 - AV1 and H.266 (experimental) are more stable
