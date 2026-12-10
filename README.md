@@ -2,9 +2,9 @@
 
 **QO-100 DATV transmit and receive console for Windows, controlled from your browser**, by HB9IIU.
 
-QOCAST sends DVB-S2 video to the QO-100 satellite with an ADALM-Pluto, and shows
-what comes back with one or two receivers. Everything is on one page. Nothing to
-install: unzip and start.
+QOCAST sends DVB-S2 video to the QO-100 satellite with an **ADALM-Pluto** or a
+**FISHBall** (Tezuka firmware), and shows what comes back with one or two receivers.
+Everything is on one page. Nothing to install: unzip and start.
 
 ![QOCAST main page](images/screenshot.png)
 
@@ -47,7 +47,7 @@ So QOCAST **tests what you actually send** and adapts the settings to it:
 ## What you need
 
 - **Windows 10 or 11**, 64-bit
-- **ADALM-Pluto**, connected by USB or Ethernet, with one of these firmwares:
+- **ADALM-Pluto** or **FISHBall**, connected by USB or Ethernet, with one of these firmwares:
   - [PlutoDVB2](https://github.com/F5OEO/plutosdr-fw/releases) by F5OEO
   - [Tezuka](https://github.com/F5OEO/tezuka_fw) with the DATV modulator
     (Zynq 7020 boards, such as the FISHBall 7020)
