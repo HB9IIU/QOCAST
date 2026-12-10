@@ -13,14 +13,13 @@ page in your browser, the received pictures included.
 
 ![QOCAST main page](images/screenshot.png)
 
-## What's new in 0.16.0
+## What's new in 0.16.1
 
-- General polish: cosmetic refinements and various small improvements throughout the interface.
-- PicoTuner on the network (Ethernet): found by itself, two receivers (experimental).
-- Setup: new video codec choice "H.266 (experimental)" (processor only, smaller picture, almost no receiver can show it yet).
-- Setup: new video codec choice "AV1 (experimental)" (processor only; Open Tuner R01.01 or later shows it).
-- Receivers can show AV1 (converted for the browser, based on DH1RK's Open Tuner code); other streams are unchanged.
-- H.266 and AV1: at Start QOCAST checks the processor speed and uses the largest picture size it can encode live.
+- Better film and camera tests for all codecs, with more detail on screen
+- AV1 and H.266 (experimental) are more stable
+- Bug fixes and small screen improvements
+
+**Please note:** AV1 and H.266 are experimental and encoded by the processor, so they need a powerful PC. On a slower computer, tests take longer, the picture size is reduced, and the video may freeze. For everyday use, H.264 or H.265 is recommended.
 
 Older versions: see the **[Releases](../../releases)** page.
 
@@ -97,6 +96,7 @@ To update: unzip the new version, then copy the `data` folder of the old version
 
 - Windows 10 or 11, 64-bit
 - An **NVIDIA graphics card** (the video is encoded with NVENC, H.265)
+- For AV1 and H.266 (experimental): a **powerful processor**
 - **ADALM-Pluto** with the **PlutoDVB2 firmware** (F5OEO), connected by USB
   or Ethernet. Firmware download:
   [github.com/F5OEO/plutosdr-fw/releases](https://github.com/F5OEO/plutosdr-fw/releases)
