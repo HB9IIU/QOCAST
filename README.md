@@ -8,6 +8,10 @@ Everything is on one page. Nothing to install: unzip and start.
 
 ![QOCAST main page](images/screenshot.png)
 
+## QOCAST Plus
+
+Have a **FISHBall 7020**? Try **[QOCAST Plus](https://github.com/HB9IIU/QOCAST-Plus)**: one FISHBall both transmits and receives, so no separate receiver is needed. It needs Tezuka firmware, an Ethernet connection, and your LNB on the receive input through a bias-T. It is an early release.
+
 ## What's new in 0.16.3
 
 - Better film and camera tests for all codecs, with more detail on screen
