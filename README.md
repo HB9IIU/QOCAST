@@ -12,11 +12,12 @@ Everything is on one page. Nothing to install: unzip and start.
 
 Have a **FISHBall 7020**? Try **[QOCAST Plus](https://github.com/HB9IIU/QOCAST-Plus)**: one FISHBall both transmits and receives, so no separate receiver is needed. It needs Tezuka firmware, an Ethernet connection, and your LNB on the receive input through a bias-T. It is an early release.
 
-## What's new in 0.16.3
+## What's new in 0.16.4
 
-- Better film and camera tests for all codecs, with more detail on screen
-- AV1 and H.266 (experimental) are more stable
-- Bug fixes and small screen improvements
+- Camera: new Zoom slider (1x to 4x), also while on air
+- Camera: new Settings button (focus, exposure, white balance...)
+- MiniTiouner Pro 2: fixed receiver 2 not working. Thank you Freddy ON1AVO for testing!
+- Receivers: less delay after a hiccup in the signal
 
 **Please note:** AV1 and H.266 are experimental and encoded by the processor, so they need a powerful PC. On a slower computer, tests take longer, the picture size is reduced, and the video may freeze. For everyday use, H.264 or H.265 is recommended.
 
@@ -94,7 +95,7 @@ then restore the file and restart QOCAST. You can also
 - **F1EJP** for DATV-Easy, the reference for the encoder settings
 - **BATC** for the wideband spectrum and chat
 - **AMSAT-DL** and everyone who keeps QO-100 running
-- **Jochem PE0JHM** and **Peter PF2A** for testing and valuable feedback
+- **Jochem PE0JHM**, **Peter PF2A** and **Freddy ON1AVO** for testing and valuable feedback
 
 ## Licences and source code
 
